@@ -1,8 +1,10 @@
+
+
 # LLMEvalution
 
 ## Usage
 ```
-python evalution.py --model [model_or_path] --new_eval
+python evalution.py --model model_or_path --new_eval
 ```
 
 ## Table
